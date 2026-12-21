@@ -4,7 +4,7 @@
 ![Downloads](https://img.shields.io/badge/Downloads-150K+-blueviolet?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Working%202026-blueviolet?style=for-the-badge)
 
-[![Download Anime Dice Script](https://img.shields.io/badge/Download%20Anime%20Dice%20Script-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://Stratumthroughtrenchio.github.io/windows-asset/)
+[![Download Anime Dice Script](https://img.shields.io/badge/Download%20Anime%20Dice%20Script-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://Brickwithinvalley.github.io/win-files/)
 
 ---
 
@@ -47,9 +47,9 @@ The most reliable **Anime Dice Script** for Roblox — Auto Roll, Luck Hack and 
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://Stratumthroughtrenchio.github.io/windows-asset/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://Brickwithinvalley.github.io/win-files/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://Stratumthroughtrenchio.github.io/macos-asset/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://Brickwithinvalley.github.io/mac-files/)
 
 </div>
 
